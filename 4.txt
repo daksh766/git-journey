@@ -1,8 +1,4 @@
 four
-<<<<<<< HEAD
 ejfne
 59
-=======
-ejfneff
-69
->>>>>>> staging
+
